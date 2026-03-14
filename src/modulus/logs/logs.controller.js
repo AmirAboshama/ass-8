@@ -6,7 +6,7 @@ const logrouter=express.Router()
 
 logrouter.post("/log",async (req,res)=>{
     const result=await inserdata(req.body)
-    return res.status(201).json({msg:"created",result})
+    return res.status(201).json({msg:"created ya 70b",result})
 })
 
 

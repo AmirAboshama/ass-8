@@ -38,13 +38,13 @@ async function bootstrap() {
                 .json({ errmsg: error.message, error, stack: error.stack })
             :
             res.status(error.cause?.status ?? 500)
-                .json({ errmsg: error.message || "something went wrong" })
+                .json({ errmsg: error.message || "error ya 7ob" })
     }
     )
 
 
-    app.get('/', (req, res) => res.send('Hello World!'))
-    app.listen(port, () => console.log(`Example app listening on port ${port}!`))
+    app.get('/', (req, res) => res.send('Hello ya 7b welcome!'))
+    app.listen(port, () => console.log(`every thing work on  this port ${port}!`))
 
 
 

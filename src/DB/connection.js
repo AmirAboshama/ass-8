@@ -10,8 +10,8 @@ export async function testdbconnection() {
     
     try {
         await client.connect();
-        console.log('Connected successfully to server');
+        console.log('Connected successfully to server ya 7ob');
     } catch (error) {
-        console.log('Connected failed to connect',error);
+        console.log('Connected failed ya 8ali',error);
     
     }}

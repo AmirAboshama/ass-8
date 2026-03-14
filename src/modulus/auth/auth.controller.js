@@ -5,21 +5,13 @@ import { createAuthorcollection, createbookcollection, createindex, createlogsco
 
 const authrouter = express.Router()
 
-// authrouter.get("/",(req,res)=>{
-// res.send("authpage")
-// })
 
-// authrouter.post("/signup",async (req,res)=>{
-// const result=await signup(req.body)
-// return res.status(201).json({msg:"created",result})
-
-// })
 
 authrouter.post("/collection/books",async (req,res)=>{
     
     const result =await createbookcollection()
     
-    return res.status(201).json({msg:"created"})
+    return res.status(201).json({msg:"done ya gmil"})
 })
 
 
@@ -27,7 +19,7 @@ authrouter.post("/collection/books/index",async (req,res)=>{
     
     const result =await createindex()
     
-    return res.status(201).json({msg:"created"})
+    return res.status(201).json({msg:"done ya gmil"})
 })
 
 
@@ -35,13 +27,13 @@ authrouter.post("/collection/author",async (req,res)=>{
     
     const result =await createAuthorcollection(req.body)
     
-    return res.status(201).json({msg:"created",result})
+    return res.status(201).json({msg:"created ya gmil",result})
 })
 
 authrouter.post("/collection/logs",async (req,res)=>{
     const result=await createlogscollection()
     
-    return res.status(201).json({msg:"created"})
+    return res.status(201).json({msg:"created ya gmil"})
 })
 
 export default authrouter
